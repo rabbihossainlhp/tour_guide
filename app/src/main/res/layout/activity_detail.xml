@@ -2,6 +2,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
+    <!-- Modified by rabbihossainlhp for GitHub contribution demo -->
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -13,7 +15,7 @@
             android:layout_width="match_parent"
             android:layout_height="220dp"
             android:scaleType="centerCrop"/>
-
+        
         <TextView
             android:id="@+id/titleText"
             android:layout_width="wrap_content"
@@ -34,6 +36,16 @@
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:paddingTop="10dp"/>
+
+        <!-- Added by rabbihossainlhp for visible contribution -->
+        <TextView
+            android:id="@+id/contributorNote"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contributed by rabbihossainlhp (GitHub)"
+            android:textColor="#FF9800"
+            android:paddingTop="24dp"
+            android:textStyle="italic" />
 
     </LinearLayout>
 
